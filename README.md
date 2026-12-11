@@ -286,6 +286,7 @@ But knowing the stuff will help you become better! :muscle:*
 - :link: [Codemia](https://codemia.io/)
 - :link: [LabEx](https://labex.io/)
 - :link: [Codebattle](https://codebattle.hexlet.io/)
+- :link: [Prep Room](https://preproom.ai/)
 
 ### Learning through entertainment:
 - [Robocode](https://robocode.sourceforge.io/)

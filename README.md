@@ -165,7 +165,7 @@ But knowing the stuff will help you become better! :muscle:*
 - :scroll: [Programming Paradigms for Dummies: What Every Programmer Should Know](https://www.info.ucl.ac.be/~pvr/VanRoyChapter.pdf)
 - [Learn X in Y Minutes](https://learnxinyminutes.com/)
   Learn the basics of a language in a highly condensed way.
-- [Hyperpolyglot](http://hyperpolyglot.org/)
+- [Hyperpolyglot](https://hyperpolyglot.org/)
   Compare commonly used features of more or less similar languages side-by-side. Helps you to jump Python<->Ruby, Ocaml<->Haskell, etc.
 - :page_facing_up: [Pomodoro for Programmers](https://medium.com/@mr_mig_by/pomodoro-for-programmers-d6568dd1e6fc)
 - :book: [Site Reliability Engineering](https://landing.google.com/sre/sre-book/toc/index.html)
@@ -270,7 +270,7 @@ But knowing the stuff will help you become better! :muscle:*
 - :link: [HackerEarth](https://hackerearth.com/)
 - :link: [TopCoder](https://www.topcoder.com/)
 - :link: [Codewars](https://codewars.com/)
-- :link: [Exercism](http://www.exercism.io/)
+- :link: [Exercism](https://exercism.org/)
 - :link: [CodeSignal](https://codesignal.com/)
 - :link: [Project Euler](https://projecteuler.net/)
 - :link: [LeetCode](https://leetcode.com/)

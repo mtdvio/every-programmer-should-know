@@ -46,7 +46,7 @@ But knowing the stuff will help you become better! :muscle:*
   Check for things you do not know about Strings, Addresses, Names, Numbers, Emails, Timezones and Dates and more.
 
 ### Algorithms
-- [Big O Cheatsheet](http://bigocheatsheet.com/)
+- [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 - :book: [Computer Science Distilled](https://www.goodreads.com/book/show/34189798-computer-science-distilled)
 - :book: [Grokking Algorithms](https://www.goodreads.com/book/show/22847284-grokking-algorithms-an-illustrated-guide-for-programmers-and-other-curio)
 - :book: [Introduction to Algorithms](https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms?from_search=true&from_srp=true&qid=8mUglV9uZ1&rank=1)
@@ -62,14 +62,14 @@ But knowing the stuff will help you become better! :muscle:*
 
 ### Numbers
 - :book: [How to Count](https://www.goodreads.com/book/show/12093869-how-to-count)
-- :page_facing_up: [Floating Point Guide](http://floating-point-gui.de/)
+- :page_facing_up: [Floating Point Guide](https://floating-point-gui.de/)
 - :page_facing_up: [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html#680)
 - :page_facing_up: [Basic Number Theory Every Programmer Should Know...](https://www.codechef.com/wiki/tutorial-number-theory/)
 
 ### Strings
 - :page_facing_up: [Unicode and Character Sets](https://www.joelonsoftware.com/articles/Unicode.html)
 - [Homoglyphs](https://github.com/codebox/homoglyph/)
-- [Unicode Common Locale Data Repository](http://cldr.unicode.org/)
+- [Unicode Common Locale Data Repository](https://cldr.unicode.org/)
 - :movie_camera: [ASCII](https://www.youtube.com/watch?v=B1Sf1IhA0j4)
 - :movie_camera: [UTF-8](https://www.youtube.com/watch?v=vLBtrd9Ar28)
 
@@ -148,7 +148,7 @@ But knowing the stuff will help you become better! :muscle:*
 - :movie_camera: [The Future of Programming](http://worrydream.com/dbx/)
 - :page_facing_up: [The Good Software Development Manifesto](https://www.infoworld.com/article/3214481/application-development/the-good-software-development-manifesto.html)
 - :movie_camera: [All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE)
-- :page_facing_up: [Teach Yourself Programming in Ten Years](http://norvig.com/21-days.html)
+- :page_facing_up: [Teach Yourself Programming in Ten Years](https://norvig.com/21-days.html)
 
 
 ### Practices
@@ -260,7 +260,7 @@ But knowing the stuff will help you become better! :muscle:*
 - [Dzone](https://dzone.com/)
 
 ### Coding Practice Sites :zap:
-- :link: [CodeForces](http://codeforces.com/)
+- :link: [CodeForces](https://codeforces.com/)
 - :link: [CodeChef](https://www.codechef.com)
 - :link: [Coderbyte](https://coderbyte.com/)
 - :link: [CodinGame](https://www.codingame.com/)

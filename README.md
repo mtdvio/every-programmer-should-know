@@ -95,6 +95,7 @@ But knowing the stuff will help you become better! :muscle:*
 
 ### Machine Learning
 - :school: [Andrew NG Machine Learning Specification Class](https://www.coursera.org/specializations/machine-learning-introduction)
+- :page_facing_up: [Five LoRA Fine-Tuning Pitfalls in Production (2026)](https://blog.lynxflow.co/en/posts/five-lora-finetuning-pitfalls-qwen3-qwen4-2026/)
 
 ### RegExp
 - :link: [RegexHQ](https://github.com/regexhq)

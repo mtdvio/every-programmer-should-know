@@ -110,7 +110,7 @@ But knowing the stuff will help you become better! :muscle:*
 - :page_facing_up: [OWASP Top 10](https://owasp.org/www-project-top-ten) - The "gold standard" for web application vulnerabilities.
 - :page_facing_up: [Portswigger Academy](https://portswigger.net) - Practical Labs for learning about web application security.
 - :page_facing_up: [Web Application Exploits and Defenses](https://google-gruyere.appspot.com/part1)
-- :page_facing_up: [Hashing, Encryption and Encoding](https://www.integralist.co.uk/posts/hashing-and-encryption/)
+- :page_facing_up: [Hashing, Encryption and Encoding](https://www.integralist.co.uk/posts/hashing-encryption-encoding/)
 
 ### UX/Usability
 - :book: [Don't Make Me Think: A Common Sense Approach to Web Usability](https://www.goodreads.com/book/show/18197267-don-t-make-me-think-revisited)
